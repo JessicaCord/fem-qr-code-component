@@ -1,0 +1,47 @@
+
+# QR Code Component
+
+## About My Project
+
+I created this project to practice my HTML and CSS skills.
+The purpose was to recreate a QR code card using a reference
+design while making sure it works on different screen sizes.
+
+## Technologies Used
+
+- HTML
+- CSS
+- Flexbox
+- Google Fonts
+
+## My Learning Experience
+
+This project helped me better understand how to position
+elements, control spacing, and create responsive layouts.
+
+I practiced using CSS variables, padding, margins,
+border-radius, width, and max-width.
+
+One of my biggest challenges was centering the card while
+keeping the footer close to it. I was able to resolve this
+by adjusting my Flexbox layout.
+
+## Project Features
+
+- Responsive layout
+- Centered QR code card
+- Rounded corners
+- Custom typography and colors
+- Accessible image description
+
+## My Goal
+
+As a coding student at AnnieCannons, my goal is to continue
+strengthening my front-end development skills by completing
+projects and applying what I learn in class.
+
+## Project Credits
+
+Design provided by Frontend Mentor.
+
+Developed by Jessica Cordova.

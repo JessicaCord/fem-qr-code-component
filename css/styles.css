@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap");
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Slate300: hsl(212, 45%, 89%);
+  --Slate500: hsl(216, 15%, 48%);
+  --Slate900: hsl(218, 44%, 22%);
+}
+
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  background-color: var(--Slate300);
+  font-family: "Outfit", sans-serif;
+  font-size: 15px;
+  margin: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  flex: 1;
+}
+
+.card {
+  background-color: var(--White);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+  padding: 16px;
+  overflow: hidden;
+  box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
+}
+
+img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  gap: 16px;
+  text-align: center;
+}
+
+h1 {
+  color: var(--Slate900);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+p {
+  color: var(--Slate500);
+  font-weight: 400;
+  margin: 0;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: var(--Slate900);
+}
+
+footer a:hover {
+  color: var(--Slate500);
+}
